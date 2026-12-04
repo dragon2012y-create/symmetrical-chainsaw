@@ -4,7 +4,7 @@
 
 -- ⚙️ ตั้งค่า
 local CORRECT_KEY = "DRAGON"   -- คีย์ (ไม่สนตัวเล็ก-ใหญ่)
-local BG_IMAGE    = ""         -- รูปพื้นหลังอนิเมะ: ใส่ "rbxassetid://ไอดีรูป" หรือ ลิงก์รูปตรง "https://....png"
+local BG_IMAGE = "https://raw.githubusercontent.com/dragon2012y-create/effective-octo-eureka/refs/heads/main/file_0000000024d4820781f8f7aa7a7f85a3.png"
 
 local TweenService = game:GetService("TweenService")
 local Players = game:GetService("Players")
